@@ -1,0 +1,21 @@
+{
+  "projectName": "discobrowar-web",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {},
+  "envVarValues": {},
+  "git": false,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "form",
+    "t3env",
+    "table",
+    "tanstack-query"
+  ]
+}
